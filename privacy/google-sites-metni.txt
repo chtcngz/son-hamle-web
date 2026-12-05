@@ -1,0 +1,70 @@
+Last updated / Son güncelleme: 28 November 2026 / 28 Kasım 2026
+
+Privacy Policy (English)
+
+This policy explains how the mobile game Wall To Wall ("the game", "we") handles information. The game is a single-player puzzle game that works fully offline.
+
+Information we collect
+
+We do not collect, store on our servers, sell or share any personal information. The game has no account system, no sign-in and no chat. It does not ask for your name, e-mail address, contacts, location, camera, microphone or photos.
+
+Information stored on your device
+
+The game saves the following only on your own device, so that you can continue where you left off: your progress (which levels you have completed and the level you are playing), lives and their timers, and your settings (sound and music volume, vibration, ball style, language). This information never leaves your device through the game. It is deleted when you uninstall the game or clear its data.
+
+If you have turned on your device's backup service (for example Android's automatic backup to your Google account), your operating system may include this saved game data in your device backup. That backup is handled by your device provider under its own privacy policy, not by us.
+
+Internet access, advertising and analytics
+
+The current version of the game does not show advertisements and does not use analytics, tracking or crash-reporting services. If a future version adds any of these (for example advertisements that you can choose to watch for extra lives), this policy will be updated before that version is released, and it will name the services used and the information they process.
+
+Children
+
+The game is suitable for all ages. Because it does not collect personal information from anyone, it does not knowingly collect personal information from children.
+
+Your rights
+
+Since we hold no personal information about you, there is nothing for us to access, correct or delete. You can delete all game data at any time by uninstalling the game, clearing its data in your device settings, or using Settings → Reset progress in the game.
+
+Changes to this policy
+
+We may update this policy. The date at the top shows the latest version. Significant changes will be published here before they take effect.
+
+Contact
+
+Questions about this policy: fkmgames1@gmail.com
+
+
+Gizlilik Politikası (Türkçe)
+
+Bu politika, Wall To Wall adlı mobil oyunun ("oyun", "biz") bilgileri nasıl ele aldığını açıklar. Oyun, tamamen çevrimdışı çalışan, tek kişilik bir bulmaca oyunudur.
+
+Topladığımız bilgiler
+
+Hiçbir kişisel veri toplamıyor, sunucularımızda saklamıyor, satmıyor ya da paylaşmıyoruz. Oyunda hesap, giriş ya da sohbet yoktur. Oyun adınızı, e-posta adresinizi, rehberinizi, konumunuzu, kameranızı, mikrofonunuzu ya da fotoğraflarınızı istemez.
+
+Cihazınızda saklanan bilgiler
+
+Kaldığınız yerden devam edebilmeniz için oyun şunları yalnızca kendi cihazınızda saklar: ilerlemeniz (bitirdiğiniz bölümler ve oynadığınız bölüm), canlarınız ve süreleri, ayarlarınız (efekt ve müzik sesi, titreşim, top modeli, dil). Bu bilgiler oyun aracılığıyla cihazınızdan hiçbir yere gönderilmez. Oyunu kaldırdığınızda ya da verilerini temizlediğinizde silinir.
+
+Cihazınızın yedekleme hizmeti açıksa (örneğin Android'in Google hesabınıza otomatik yedeklemesi), işletim sisteminiz bu oyun verilerini cihaz yedeğine ekleyebilir. Bu yedek bizim tarafımızdan değil, cihaz sağlayıcınız tarafından kendi gizlilik politikasına göre işlenir.
+
+İnternet, reklam ve analiz
+
+Oyunun şu anki sürümü reklam göstermez; analiz, izleme ya da çökme raporlama hizmeti kullanmaz. İleride bunlardan biri eklenirse (örneğin isteğe bağlı olarak izlenip can kazandıran reklamlar), o sürüm yayınlanmadan önce bu politika güncellenecek; kullanılan hizmetler ve işledikleri bilgiler burada belirtilecektir.
+
+Çocuklar
+
+Oyun her yaşa uygundur. Kimseden kişisel veri toplamadığı için çocuklardan da bilerek kişisel veri toplamaz.
+
+Haklarınız
+
+Hakkınızda hiçbir kişisel veri tutmadığımız için erişilecek, düzeltilecek ya da silinecek bir veri de bulunmuyor. Bütün oyun verilerini istediğiniz zaman oyunu kaldırarak, cihaz ayarlarından verilerini temizleyerek ya da oyundaki Ayarlar → İlerlemeyi sıfırla ile silebilirsiniz.
+
+Değişiklikler
+
+Bu politikayı güncelleyebiliriz. En üstteki tarih son sürümü gösterir. Önemli değişiklikler yürürlüğe girmeden önce bu sayfada yayınlanır.
+
+İletişim
+
+Bu politikayla ilgili sorularınız için: fkmgames1@gmail.com
